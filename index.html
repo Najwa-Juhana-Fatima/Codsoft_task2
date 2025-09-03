@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Captioning AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🖼️ Image Captioning AI</h1>
+            <p>Upload any image and get an AI-generated description instantly</p>
+        </div>
+
+        <div class="upload-section">
+            <div class="upload-area" id="uploadArea">
+                <div class="upload-icon">📁</div>
+                <h3>Drag & Drop your image here</h3>
+                <p>or</p>
+                <button class="upload-btn" id="uploadButton">
+                    Choose File
+                </button>
+                <input type="file" id="fileInput" class="file-input" accept="image/*">
+            </div>
+
+            <div class="image-preview" id="imagePreview">
+                <img id="previewImage" src="" alt="Preview">
+            </div>
+
+            <div class="loading" id="loading">
+                <div class="spinner"></div>
+                <p>AI is analyzing your image...</p>
+            </div>
+
+            <div class="result-section" id="resultSection">
+                <h3>AI Generated Caption:</h3>
+                <div class="caption-display" id="captionDisplay">
+                    Your caption will appear here...
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Powered by Hugging Face Transformers • Runs entirely in your browser</p>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@xenova/transformers@2.5.0"></script>
+    <script src="script.js"></script>
+</body>
+</html>
